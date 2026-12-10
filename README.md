@@ -6,7 +6,6 @@ I'm a Software Engineering student interested in building software solutions, ex
 
 I enjoy working on projects that combine problem-solving, software architecture, algorithms, and artificial intelligence. I'm particularly interested in AI, Machine Learning, Deep Learning, and intelligent systems, as well as backend development and designing efficient, maintainable software.
 
-### 🛠️ Technologies & Tools
 ## 🛠️ Technologies & Tools
 
 **Programming Languages**
